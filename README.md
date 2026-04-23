@@ -13,7 +13,7 @@ Create a virtual environment and install dependencies:
 
 ```bash
 python3 -m venv venv
-source venv/bin/activate   # Windows: venv\Scripts\activate
+source venv/bin/activate
 pip install -r requirements.txt
 ```
 
@@ -24,7 +24,7 @@ pip install -r requirements.txt
 Run the data analysis script:
 
 ```bash
-python Part_1_Data_Analysis_Script.py
+python analysisScript.py
 ```
 
 This will:
@@ -40,7 +40,7 @@ This will:
 Start the Streamlit application:
 
 ```bash
-streamlit run Part_2_Web_Application.py
+streamlit run app.py
 ```
 
 In the app:
@@ -62,10 +62,10 @@ In the app:
 ## Project Files
 
 ```
-Part_1_Data_Analysis_Script.py   # data processing and modeling
-Part_2_Web_Application.py        # Streamlit app
+analysisScript.py                # data processing and modeling
+app.py                           # Streamlit app
 requirements.txt                 # dependencies
-summary.md                       # portfolio manager recommendation
+IntervalCaseStudySummary.pdf     # portfolio manager recommendation
 ```
 
 ---
@@ -81,4 +81,4 @@ summary.md                       # portfolio manager recommendation
 
 ## Summary
 
-See `summary.md` for the full portfolio manager recommendation and interpretation of results.
+See `IntervalCaseStudySummary.pdf` for the full portfolio manager recommendation and interpretation of results.
